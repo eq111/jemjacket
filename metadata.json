@@ -1,0 +1,8 @@
+{
+  "name": "Jemjacket",
+  "description": "Contemporary Jordan-based outerwear brand and curated jacket catalog with bilingual Arabic and English storefront and WhatsApp order inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
